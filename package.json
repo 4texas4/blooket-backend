@@ -1,0 +1,13 @@
+{
+  "name": "blooket-backend",
+  "version": "1.0.0",
+  "description": "Blooket bot backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cycletls": "2.0.5",
+    "puppeteer": "24.43.1"
+  }
+}

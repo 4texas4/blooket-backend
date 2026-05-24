@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Nunito:400,700,800|Titan+One" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="/bblogo.png" />
+    <title>Blooket Bot</title>
+</head>
+<body>
+    <div class="card">
+        <div id="cc">
+            <div class="card-title">🎮 Blooket Bot</div>
+            <div class="field">
+                <label>Game ID</label>
+                <input id="gcode" placeholder="1234567" maxlength="9" />
+            </div>
+            <div class="field">
+                <label>Nickname</label>
+                <input id="gname" placeholder="Enter a name" />
+            </div>
+            <button class="join-btn" onclick="join()">Join Game</button>
+        </div>
+        <div class="status-bar" id="status">Status: Ready</div>
+        <div id="ctrlpanel"></div>
+    </div>
+
+    <div class="errorBar" id="error"></div>
+
+    <script type="module" src="/script.js"></script>
+</body>
+</html>
